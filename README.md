@@ -103,15 +103,12 @@ The design focuses on **strong contrast, clear hierarchy, responsive layouts and
 | Status | Feature                   |
 | :----: | ------------------------- |
 |    ☐   | Advanced court search     |
-|    ☐   | Search by city / province |
+|    ☐   | Search by province        |
 |    ☐   | "Courts near me"          |
 |    ☐   | Court ratings & reviews   |
-|    ☐   | Favorite courts           |
 |    ☐   | Community photos          |
 |    ☐   | Basketball events         |
-|    ☐   | User accounts             |
-|    ☐   | Cloud database            |
-|    ☐   | PWA support               |
+|    ☐   | Database Json             |
 
 </div>
 
