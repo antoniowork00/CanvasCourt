@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏀 CanvasCourt
+#  ![CanvasCourt](CanvasCourt(1).png)
 
 ### **Where Basketball Meets Art**
 
